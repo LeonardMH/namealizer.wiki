@@ -1,5 +1,3 @@
-# Feature roadmap for namealizer
-
 ## Version 0.5 (Implemented)
 
 Fully implemented base feature set. Limited error checking. No testing.
